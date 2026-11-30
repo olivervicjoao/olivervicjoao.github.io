@@ -3,8 +3,7 @@ cv:
   name: João Víctor Costa de Oliveira
   headline: PhD Student in Computational Modeling
   email:
-    - oliveira.joao@estudante.ufjf.br
-    - jvco.eng@gmail.com
+    - oliveira.joao@estudante.ufjf.br and jvco.eng@gmail.com
   location: Juiz de Fora, Brazil
   website: https://olivervicjoao.github.io/
 
@@ -196,8 +195,8 @@ cv:
 
     Languages:
       - name: Portuguese
-        summary: Proficient (self-reported)
+        summary: Native Speaker
       - name: English
-        summary: Proficient (self-reported)
+        summary: Fluent
       - name: German
-        summary: Proficient (self-reported)
+        summary: Proficient
