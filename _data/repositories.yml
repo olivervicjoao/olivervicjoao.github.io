@@ -4,7 +4,6 @@ github_users:
 repo_description_lines_max: 3
 
 github_repos:
-  # - olivervicjoao/Cardiac-Fibrosis-Mechanoimmunological
   - olivervicjoao/FibMesh
   - olivervicjoao/SaDE
   - olivervicjoao/olivervicjoao.github.io
