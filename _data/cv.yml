@@ -1,15 +1,12 @@
 # Academic CV — al-folio (_data/cv.yml)
 cv:
   name: João Víctor Costa de Oliveira
-  label: PhD Student in Computational Modeling
-  email: oliveira.joao@estudante.ufjf.br; jvco.eng@gmail.com
+  headline: PhD Student in Computational Modeling
+  email:
+    - oliveira.joao@estudante.ufjf.br
+    - jvco.eng@gmail.com
   location: Juiz de Fora, Brazil
-  image: ""
-  summary: >-
-    PhD student at the Federal University of Juiz de Fora (UFJF), Brazil,
-    and member of the FISIOCOMP research group.
-    My research focuses on coupled immune–poromechanical modeling of cardiac
-    fibrosis, numerical methods for multiphysics problems, and scientific computing.
+  website: https://olivervicjoao.github.io/
 
   social_networks:
     - network: GitHub
@@ -22,6 +19,7 @@ cv:
         url: https://www.ufjf.br/
         area: Computational Modeling
         studyType: PhD
+        degree: PhD
         start_date: "2025"
         end_date: present
         highlights:
@@ -32,6 +30,7 @@ cv:
         location: Juiz de Fora, Brazil
         area: Computational Modeling
         studyType: MSc
+        degree: MSc
         start_date: "2023"
         end_date: "2025"
         highlights:
@@ -43,6 +42,7 @@ cv:
         location: Juiz de Fora, Brazil
         area: Computational Engineering
         studyType: Bachelor's Degree
+        degree: Bachelor's Degree
         start_date: "2020"
         end_date: "2026"
         highlights:
@@ -53,6 +53,7 @@ cv:
         location: Juiz de Fora, Brazil
         area: Exact Sciences
         studyType: Bachelor's Degree
+        degree: Bachelor's Degree
         start_date: "2020"
         end_date: "2023"
         highlights:
@@ -64,7 +65,7 @@ cv:
         position: Doctoral Research Fellow
         start_date: "2025-10"
         end_date: present
-        summary: Member of the FISIOCOMP research group, working on computational modeling of cardiac systems and coupled immune–poromechanical processes.
+        summary: Member of the FISIOCOMP research group, working on coupled immune–poromechanical modeling of cardiac fibrosis, numerical methods for multiphysics problems, and scientific computing.
 
       - company: Federal University of Juiz de Fora (UFJF)
         position: Master's Research Fellow
@@ -90,7 +91,9 @@ cv:
           - Gustavo Resende Fatigate
           - et al.
         publisher: "Journal of Computational and Applied Mathematics, 472, 116770"
+        journal: "Journal of Computational and Applied Mathematics, 472, 116770"
         releaseDate: "2025"
+        date: "2025"
         summary: Journal article.
 
       - title: "Fingolimod and Neuroinflammation in MS: Representing CD8+ T-Cell Dynamics Through Mathematical Modeling and Clinical Evidence"
@@ -101,7 +104,9 @@ cv:
           - Barbara M. Quintela
           - Marcelo Lobosco
         publisher: "Sclerosis, 3, 38"
+        journal: "Sclerosis, 3, 38"
         releaseDate: "2025"
+        date: "2025"
         summary: Journal article.
 
       - title: Solving Cardiac Electrophysiology Models Based on the Markov-Chain Formulations with Tensor Cores
@@ -111,7 +116,9 @@ cv:
           - Marcelo Lobosco
           - Rodrigo Weber dos Santos
         publisher: Computing in Cardiology (CinC), São Paulo, Brazil
+        journal: Computing in Cardiology (CinC), São Paulo, Brazil
         releaseDate: "2025"
+        date: "2025"
         summary: Conference paper.
 
       - title: A mathematical model of the innate immunological response to Brucella infection
@@ -121,7 +128,9 @@ cv:
           - Leonardo Augusto de Almeida
           - Marcelo Lobosco
         publisher: IEEE International Conference on Bioinformatics and Biomedicine (BIBM), Lisbon, Portugal
+        journal: IEEE International Conference on Bioinformatics and Biomedicine (BIBM), Lisbon, Portugal
         releaseDate: "2024"
+        date: "2024"
         summary: Conference paper.
 
       - title: Avaliação de duas versões paralelas do processo de solução de sistemas de equações diferenciais ordinárias pelo Método da Exponencial de Matriz combinado com o Método da Uniformização
@@ -130,7 +139,9 @@ cv:
           - M. Lobosco
           - R. W. Santos
         publisher: XXVII National Meeting on Computational Modeling and XV Meeting on Materials Science and Technology, Ilhéus, Brazil
+        journal: XXVII National Meeting on Computational Modeling and XV Meeting on Materials Science and Technology, Ilhéus, Brazil
         releaseDate: "2024"
+        date: "2024"
         summary: "Conference paper (in Portuguese): comparison of parallel ODE solvers based on matrix exponentials and uniformization."
 
       - title: Atividade do Grupo de Educação Tutorial na disciplina de Introdução à Engenharia Computacional
@@ -142,7 +153,9 @@ cv:
           - A. F. Cavalini
           - et al.
         publisher: Brazilian Congress on Engineering Education (COBENGE), Vitória, Brazil
+        journal: Brazilian Congress on Engineering Education (COBENGE), Vitória, Brazil
         releaseDate: "2024"
+        date: "2024"
         summary: Conference paper (in Portuguese).
 
     Projects:
@@ -165,22 +178,26 @@ cv:
       - name: Cardiac and Biological Modeling
         icon: fa-solid fa-heart-pulse
         keywords: "Cardiac poromechanics, cardiac fibrosis, mechanobiology, computational immunology, cardiac growth and remodeling"
+        summary: "Cardiac poromechanics, cardiac fibrosis, mechanobiology, computational immunology, cardiac growth and remodeling"
       - name: Numerical Methods and Scientific Computing
         icon: fa-solid fa-calculator
         keywords: "Finite element methods, numerical linear algebra, coupled multiphysics solvers, high-performance computing"
+        summary: "Finite element methods, numerical linear algebra, coupled multiphysics solvers, high-performance computing"
       - name: Computational Modeling and Optimization
         icon: fa-solid fa-chart-line
         keywords: "Evolutionary computation, combinatorial optimization, complex networks, uncertainty quantification"
+        summary: "Evolutionary computation, combinatorial optimization, complex networks, uncertainty quantification"
 
     Skills:
       - name: Preferred Programming Languages
         icon: fa-solid fa-code
         keywords: "Python, C, C++, Fortran, Julia"
+        summary: "Python, C, C++, Fortran, Julia"
 
     Languages:
       - name: Portuguese
-        summary: Proficient
+        summary: Proficient (self-reported)
       - name: English
-        summary: Proficient
+        summary: Proficient (self-reported)
       - name: German
-        summary: Proficient
+        summary: Proficient (self-reported)
